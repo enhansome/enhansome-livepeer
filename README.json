@@ -18,7 +18,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-24T09:53:44Z",
-                "open_issues": 343,
+                "open_issues": 337,
                 "owner": "livepeer",
                 "repo": "go-livepeer",
                 "stars": 588,
@@ -484,7 +484,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T22:05:54.644Z",
+    "last_updated": "2026-11-27T21:47:36.084Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community curated list of projects, tutorials, demos, and resources within the Livepeer ecosystem",
