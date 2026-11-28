@@ -144,7 +144,7 @@
                 "open_issues": 13,
                 "owner": "victorges",
                 "repo": "justcast.it",
-                "stars": 40,
+                "stars": 38,
                 "topics": [
                   "broadcasting",
                   "ffmpeg",
@@ -484,7 +484,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:47:36.084Z",
+    "last_updated": "2026-11-28T20:43:53.126Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community curated list of projects, tutorials, demos, and resources within the Livepeer ecosystem",
