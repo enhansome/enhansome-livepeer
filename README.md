@@ -117,7 +117,7 @@ A community curated list of projects, tutorials, demos, and resources within the
 ### Demo Apps
 
 * [OurTube - decentralized YouTube sample app](https://github.com/suhailkakar/Decentralized-YouTube) ⭐ 428 | 🐛 6 | 🌐 TypeScript | 📅 2024-01-10
-* [Justcast.it: 1 click "start livestream" from the browser](https://github.com/victorges/justcast.it) ⭐ 38 | 🐛 13 | 🌐 TypeScript | 📅 2023-04-30
+* [Justcast.it: 1 click "start livestream" from the browser](https://github.com/victorges/justcast.it) ⭐ 39 | 🐛 13 | 🌐 TypeScript | 📅 2023-04-30
 * [Demo TikTok clone built on Livepeer + Lens Protocol](https://github.com/livepeer/livepeer-lens-shortvideos) ⭐ 23 | 🐛 0 | 🌐 JavaScript | 📅 2023-01-25
 * [WebRTMP sample app](https://github.com/livepeer/webrtmp-sdk) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2023-08-07
 * [Token gating a video on an EVM chain](https://github.com/suhailkakar/Livepeer-EVM-Tokengating) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2024-03-02
@@ -194,4 +194,4 @@ A community curated list of projects, tutorials, demos, and resources within the
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
