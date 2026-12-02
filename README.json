@@ -17,8 +17,8 @@
                 "id": 94728962,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-24T09:53:44Z",
-                "open_issues": 337,
+                "last_commit": "2026-12-01T10:17:52Z",
+                "open_issues": 336,
                 "owner": "livepeer",
                 "repo": "go-livepeer",
                 "stars": 588,
@@ -162,7 +162,7 @@
               "description": "livepeer/livepeer-lens-shortvideos",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "A demo TikTok clone built on top of Livepeer and Lens Protocol",
                 "homepage": null,
                 "id": 592445715,
@@ -484,7 +484,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:30:49.705Z",
+    "last_updated": "2026-12-02T11:33:11.556Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community curated list of projects, tutorials, demos, and resources within the Livepeer ecosystem",
